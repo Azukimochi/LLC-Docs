@@ -3,6 +3,7 @@
 
 # Production build
 /build
+/redirects/dist
 
 # Docusaurus cache / generated
 .docusaurus
