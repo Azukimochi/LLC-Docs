@@ -1,0 +1,221 @@
+{
+  "": {
+    "to": "/llc/"
+  },
+  "docs/intro": {
+    "to": "/llc/",
+    "anchors": {
+      "/support/": ["サポート用discord"],
+      "/llc/#requirements": ["modular-avatar--ndmf-前提-対応環境"],
+      "/llc/guide/install/": ["llc-v220", "llc-180"],
+      "/llc/guide/update/#v1-v2": ["light-limit-changer-v1とv2の比較", "ライティング機能", "オプション機能"],
+      "/llc/guide/setup/": ["v200-以降の使い方"],
+      "/llc/v1/guide/": ["v1xx-の使い方"],
+      "/llc/info/changelog/": ["更新履歴"]
+    }
+  },
+  "docs/v2/tutorial/howtouse-basic": {
+    "to": "/llc/guide/setup/",
+    "aliases": ["docs/v2/v2-tutorial/howtouse-basic"],
+    "anchors": {
+      "/llc/guide/setup/#setup": ["アバターへのlight-limit-changerの導入"],
+      "/llc/guide/setup/#設定を変える": ["設定の変更方法"],
+      "/llc/howto/reuse/#設定が入った状態でアバターに追加する": ["プリセットを導入する場合"]
+    }
+  },
+  "docs/v2/description/disc_intro": {
+    "to": "/llc/settings/overview/",
+    "aliases": ["docs/v2/discription/disc_intro", "docs/v2/v2-discription/disc_intro"],
+    "anchors": {
+      "/llc/settings/overview/#モードを切り替える": ["各種モード"],
+      "/llc/settings/overview/#解説モード": ["解説モード"],
+      "/llc/play/switching/#presets": ["プリセット"]
+    }
+  },
+  "docs/v2/description/disc_feature": {
+    "to": "/llc/settings/features/",
+    "aliases": ["docs/v2/discription/disc_feature", "docs/v2/v2-discription/disc_feature"],
+    "anchors": {
+      "/llc/settings/lighting/#min-light": ["明るさの下限"],
+      "/llc/settings/lighting/#max-light": ["明るさの上限"],
+      "/llc/settings/lighting/#monochrome": ["ライトのモノクロ化機能"],
+      "/llc/settings/lighting/#unlit": ["unlit機能"],
+      "/llc/settings/lighting/#emission": ["エミッション機能"],
+      "/llc/settings/lighting/#light-direction": ["光源の向き"],
+      "/llc/settings/color/#hue": ["色相"],
+      "/llc/settings/color/#saturation": ["彩度"],
+      "/llc/settings/color/#brightness": ["明度"],
+      "/llc/settings/color/#gamma": ["ガンマ"],
+      "/llc/settings/color/#temperature": ["色温度"],
+      "/llc/settings/liltoon/": ["liltoon"],
+      "/llc/settings/liltoon/#影環境強度": ["影環境強度"],
+      "/llc/settings/liltoon/#頂点ライト強度": ["頂点ライト強度"],
+      "/llc/settings/liltoon/#distance-fade": [
+        "距離フェード", "色", "開始距離", "終了距離", "強度", "裏面を影にする", "リムライトの色", "リムライトの細さ"
+      ],
+      "/llc/settings/liltoon/#backlight": [
+        "逆光ライト", "逆光ライトを使用する", "逆光ライトの色", "メインカラーの強度", "影の範囲", "影のぼかし",
+        "光源からの指向性", "視線方向の影響度", "裏面で無効化"
+      ],
+      "/llc/settings/liltoon/#影を受け取る": ["影を受け取る"],
+      "/llc/settings/liltoon/#rimlight": [
+        "リムライト", "リムライトを有効にする", "リムライトの色-1", "メインカラーの強度-1", "ライトの明るさを反映",
+        "影部分で無効化", "裏面で無効化-1", "範囲", "ぼかし", "リムライトの細さ-1"
+      ],
+      "/llc/settings/poiyomi/": ["poiyomi"],
+      "/llc/settings/poiyomi/#add-pass": ["明るさの上限add-pass", "ライトのモノクロ化add-pass"],
+      "/llc/settings/poiyomi/#pp-animations": [
+        "pp-animations", "明るさの乗算率", "明るさの加算率", "エミッションの乗算率", "出力される色の強度"
+      ]
+    }
+  },
+  "docs/v2/description/tips/disc_preset": {
+    "to": "/llc/play/switching/",
+    "aliases": ["docs/v2/discription/tips/disc_preset", "docs/v2/v2-discription/tips/disc_preset"],
+    "anchors": {
+      "/llc/play/switching/#プリセットを追加する": ["プリセットの追加方法"],
+      "/llc/play/switching/#プリセットの内容を決める": ["プリセットの設定方法"]
+    }
+  },
+  "docs/v2/description/tips/disc_template": {
+    "to": "/llc/howto/reuse/",
+    "aliases": ["docs/v2/discription/tips/disc_template", "docs/v2/v2-discription/tips/disc_template"],
+    "anchors": {
+      "/llc/howto/reuse/#保存する": ["テンプレートの保存方法"],
+      "/llc/howto/reuse/#読み込む": ["テンプレートの読み込み機能"]
+    }
+  },
+  "docs/v2/description/tips/disc_backlight": {
+    "to": "/llc/howto/backlight/",
+    "aliases": ["docs/v2/discription/tips/disc_backlight", "docs/v2/v2-discription/tips/disc_backlight"],
+    "anchors": {
+      "/llc/howto/backlight/#mask": ["顔や口の中に逆光が落ちないようにするひと手間", "maskの有無の比較"],
+      "/llc/howto/backlight/#逆光をつける": ["逆光ライトの簡単な使い方"]
+    }
+  },
+  "docs/v2/description/tips/disc_settingcopy": {
+    "to": "/llc/howto/reuse/#copy",
+    "aliases": ["docs/v2/discription/tips/disc_settingcopy", "docs/v2/v2-discription/tips/disc_settingcopy"],
+    "anchors": {
+      "/llc/howto/reuse/#コピーする": ["コピー方法"],
+      "/llc/howto/reuse/#貼り付ける": ["貼り付け方法"]
+    }
+  },
+  "docs/v2/description/tips/disc_installposition": {
+    "to": "/llc/howto/menu/#position",
+    "aliases": ["docs/v2/discription/tips/disc_installposition", "docs/v2/v2-discription/tips/disc_installposition"]
+  },
+  "docs/v2/description/tips/disc_meshsetting": {
+    "to": "/llc/howto/match/",
+    "aliases": ["docs/v2/discription/tips/disc_meshsetting", "docs/v2/v2-discription/tips/disc_meshsetting"],
+    "anchors": {
+      "/llc/howto/match/#limit": ["明るさの上限と下限を揃える"],
+      "/llc/howto/match/#vertex": ["頂点ライトを揃える"],
+      "/llc/howto/match/#mesh": ["meshのanchorとboundsを揃える"]
+    }
+  },
+  "docs/faq": {
+    "to": "/llc/help/faq/",
+    "anchors": {
+      "/llc/help/faq/#unity-2019で使えますか": ["unity-2022に対応している"],
+      "/llc/help/faq/#目などの一部だけが暗くなりません": ["アバターの一部目などが暗くならない"],
+      "/llc/help/faq/#新しいバージョンに更新するにはどうしたらいいですか": ["新バージョンの更新はどうしたらいいの"]
+    }
+  },
+  "docs/troubleshooting": {
+    "to": "/llc/help/troubleshooting/",
+    "aliases": ["docs/v2/description/faq/faq_nonlightchange"],
+    "anchors": {
+      "/llc/help/troubleshooting/#症状の一覧": ["症状から探す"],
+      "/llc/help/troubleshooting/#対応していないシェーダーが使われている": ["対応シェーダーではない"],
+      "/llc/help/troubleshooting/#同じ階層に同じ名前のオブジェクトがある": ["制御対象と同一階層に同じ名前のオブジェクトがある"],
+      "/llc/help/troubleshooting/#メインカラー2nd3rdを使っているliltoon": ["メインカラー2ndにテクスチャがあるliltoonの場合"],
+      "/llc/help/troubleshooting/#liltoonmultiを使っているliltoon": ["liltoonmultiシェーダーが使用されているliltoonの場合"],
+      "/llc/help/troubleshooting/#mixed-shader": ["オブジェクト1つに対応非対応シェーダーが混在している"],
+      "/llc/settings/other/#write-defaults": ["writedefaultが混在している"],
+      "/llc/help/troubleshooting/#vccalcomに登録されていない": ["vccにリポジトリが登録されていない"],
+      "/llc/help/troubleshooting/#導入時にエラーが発生する": ["vccalcomから導入時にエラーが発生する"],
+      "/llc/help/troubleshooting/#auth-issue": ["light-limit-changerが認証されていないv2有料版の場合"],
+      "/llc/help/troubleshooting/#明るさの上限が高すぎる": ["明るさ上限値の設定が高すぎる"],
+      "/llc/help/troubleshooting/#unlitが高くなっている": ["unlitの値域設定が誤っている"],
+      "/llc/help/troubleshooting/#aao-avatar-optimizer": ["aaoavataroptimizerとの併用"],
+      "/llc/help/troubleshooting/#ma-material-setter--ma-material-swap": ["ma-material-setter--ma-material-swap-との併用"],
+      "/llc/help/troubleshooting/#poiyomiのマテリアルがロックされている": ["poiyomiシェーダーのマテリアルがロックされている"]
+    }
+  },
+  "docs/changelog": {
+    "to": "/llc/info/changelog/"
+  },
+  "docs/logo": {
+    "to": "/llc/info/logo/"
+  },
+  "docs/v1/tutorial/howtouse-basic": {
+    "to": "/llc/v1/guide/",
+    "aliases": [
+      "docs/tutorial/howtouse-basic",
+      "docs/v1/v2-tutorial/howtouse-basic",
+      "docs/howtouse/howtouse-basic",
+      "docs/howtouse/howtouse-basic-old"
+    ],
+    "anchors": {
+      "/llc/v1/guide/#インストールする": ["light-limit-changerのインストール導入まで", "vccへの登録"],
+      "/llc/v1/guide/#アバターに追加する": [
+        "アバターへのlight-limit-changerの導入1120以降", "アバターへのlight-limit-changerの導入1116以前"
+      ],
+      "/llc/v1/guide/#設定を変える": ["設定の変更方法"]
+    }
+  },
+  "docs/v1/tutorial/howtouse-recommend": {
+    "to": "/llc/v1/guide/#recommended",
+    "aliases": ["docs/tutorial/howtouse-recommend", "docs/v1/v2-tutorial/howtouse-recommend"]
+  },
+  "docs/v1/description/disc_param": {
+    "to": "/llc/v1/settings/",
+    "aliases": [
+      "docs/description/disc_param",
+      "docs/description/disc_advanced",
+      "docs/v1/discription/disc_param",
+      "docs/v1/v2-discription/disc_param"
+    ]
+  },
+  "docs/v1/description/disc_general": {
+    "to": "/llc/v1/settings/#general",
+    "aliases": [
+      "docs/description/disc_general",
+      "docs/v1/discription/disc_general",
+      "docs/v1/v2-discription/disc_general"
+    ]
+  },
+  "docs/v1/description/disc_additional": {
+    "to": "/llc/v1/settings/#additional",
+    "aliases": [
+      "docs/description/disc_additional",
+      "docs/v1/discription/disc_additional",
+      "docs/v1/v2-discription/disc_additional"
+    ],
+    "anchors": {
+      "/llc/v1/settings/#色温度調整を有効にする": ["色温度調整を有効にするonoff-通常色50"],
+      "/llc/v1/settings/#彩度調整を有効にする": ["彩度調整を有効にするonoff-通常色50"],
+      "/llc/v1/settings/#ライトのモノクロ化調整を有効にする": ["ライトのモノクロ化調整を有効にするonoff"],
+      "/llc/v1/settings/#unlit調整を有効にする": ["unlit調整を有効にするonoff"],
+      "/llc/v1/settings/#そのほかの追加設定": [
+        "リセットボタンを追加するonoff", "追加コントロールをグループ化するonoff", "追加設定の初期値0-1"
+      ]
+    }
+  },
+  "docs/v1/description/disc_optional": {
+    "to": "/llc/v1/settings/#optional",
+    "aliases": [
+      "docs/description/disc_optional",
+      "docs/v1/discription/disc_optional",
+      "docs/v1/v2-discription/disc_optional"
+    ]
+  },
+  "docs/about": {
+    "to": "/about/",
+    "anchors": {
+      "/credits/": ["クレジット"],
+      "/privacy/": ["googleアナリティクスの使用について"]
+    }
+  }
+}

@@ -21,17 +21,15 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version-file: .nvmrc
-          cache: npm
 
-      - name: Install dependencies
-        run: npm ci
-      - name: Build website
-        run: npm run build
+      # 説明書は https://docs.mochisfactory.com へ移転したので、転送ページだけを公開する
+      - name: Build redirect pages
+        run: node redirects/build.mjs
 
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name == 'push'
         with:
-          path: build
+          path: redirects/dist
 
   deploy:
     name: Deploy to GitHub Pages

@@ -1,9 +1,25 @@
 # LLC-Docs
 
-[Light Limit Changer for MA](https://mochis-factory.booth.pm/items/4864776) の公式ドキュメントサイトです。
+[Light Limit Changer for MA](https://mochis-factory.booth.pm/items/4864776) の以前の公式ドキュメントサイトです。
 [Docusaurus 3](https://docusaurus.io/) で構築しています。
 
-公開URL: https://azukimochi.github.io/LLC-Docs/
+**説明書は https://docs.mochisfactory.com/llc/ に移転しました。**
+このリポジトリは、以前のURL（https://azukimochi.github.io/LLC-Docs/ ）から新しいサイトへ転送するために残しています。
+
+> [!IMPORTANT]
+> 配布済みのLight Limit Changerが以前のURLを開くため、リポジトリの削除・名前の変更・非公開化はしないでください。
+
+## 転送のしくみ
+
+- [redirects/pages.json](redirects/pages.json)：以前のURLと新しいURLの対応表。`aliases` は同じページに移動する別のURL、`anchors` は見出しへのリンクの行き先
+- [redirects/build.mjs](redirects/build.mjs)：対応表から転送ページを `redirects/dist` に作る
+
+```
+node redirects/build.mjs
+```
+
+`docs` などの移転前の原稿も残していますが、公開はしていません。
+次の「必要環境」から「ビルド」までは、移転前のサイトを手元で表示するときの手順です。
 
 ## 必要環境
 
@@ -34,4 +50,4 @@ npm run build
 ## デプロイ
 
 `main` ブランチへの push をトリガーに、GitHub Actions（[.github/workflows/deploy.yml](.github/workflows/deploy.yml)）が
-自動でビルドし GitHub Pages へデプロイします。
+自動で転送ページを作り GitHub Pages へデプロイします。
